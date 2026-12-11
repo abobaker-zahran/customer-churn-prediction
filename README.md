@@ -2,7 +2,7 @@
 
 Predicts which telecom customers are likely to leave, shows what drives churn, and estimates the business value of a retention campaign.
 
-**Live demo:** _(link added after deployment)_
+**Live demo:** [telco-churn-risk-app.streamlit.app](https://telco-churn-risk-app.streamlit.app/)
 
 ## Key results
 
